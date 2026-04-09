@@ -1,0 +1,4 @@
+python -m venv myenv
+myenv\Scripts\activate
+pip install langchain_groq langchain_openai langchain_community langgraph pydantic
+myenv\Scripts\python backend.py
